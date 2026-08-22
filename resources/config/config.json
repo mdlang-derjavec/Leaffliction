@@ -1,0 +1,8 @@
+{
+    "dataset" : "abdallahalidev/plantvillage-dataset",
+    "data_dir" : "assets/zip_data",
+    "output_dir" : "assets/unzip_data",
+    "distribution_dir" : "assets/plots",
+    "augmentation_dir": "assets/augmented",
+    "transformation_dir": "assets/transformation"
+}
